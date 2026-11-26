@@ -147,6 +147,10 @@ main {
   color: var(--b-fuerte);
 }
 
+.encabezado__curso .encabezado__nombres {
+  color: var(--tinta);
+}
+
 .indice {
   display: flex;
   flex-wrap: wrap;
@@ -1260,13 +1264,6 @@ kbd {
 
 .complejidad__nota {
   font-size: 0.9rem;
-  color: var(--tinta-2);
-}
-
-.pie {
-  max-width: 80ch;
-  margin-top: 28px;
-  font-size: 0.875rem;
   color: var(--tinta-2);
 }
 

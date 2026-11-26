@@ -114,7 +114,9 @@ export default function App() {
         <p className="encabezado__bajada">Comparar vecinos o contar valores: dos formas de ordenar un arreglo.</p>
         <p className="encabezado__curso">
           <strong>ISC211 - Estructuras de Datos</strong>
-          <span>Elvin Josué Posadas Márquez, Acxel Fabricio Canales Cáceres</span>
+          <span>
+            Integrantes: <strong className="encabezado__nombres">Elvin Posadas y Acxel Canales</strong>
+          </span>
         </p>
         <nav className="indice" aria-label="Secciones">
           <a href="#explicacion">1. Explicación</a>
@@ -213,11 +215,6 @@ export default function App() {
         <TablaComplejidad />
         <Cierre />
       </main>
-
-      <footer className="pie">
-        Algoritmos y Estructuras de Datos. Los conteos de operaciones siguen la misma regla que el proyecto Java:
-        Bubble Sort cuenta comparaciones e intercambios; Counting Sort cuenta rango, conteo, acumulado y colocación.
-      </footer>
     </div>
   )
 }
